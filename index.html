@@ -195,13 +195,13 @@
     font-size:15px;color:var(--olive-deep);display:flex;align-items:center;justify-content:center;
   }
   .cal-nav button:disabled{opacity:.32;cursor:default}
-  .cal-dow{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:4px}
+  .cal-dow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:4px}
   .cal-dow span{text-align:center;font-size:11.5px;font-weight:700;color:var(--muted);padding:3px 0}
   .cal-dow span:first-child{color:#b05340}
   .cal-dow span:last-child{color:#47688b}
-  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
   .cal-cell{
-    position:relative;aspect-ratio:1/1.06;min-height:44px;border-radius:11px;border:1px solid transparent;
+    position:relative;aspect-ratio:1/1.06;min-height:44px;min-width:0;border-radius:11px;border:1px solid transparent;
     background:#fbf7ee;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;
     font-size:15px;font-weight:700;padding:2px;line-height:1.05;transition:.14s;
   }
